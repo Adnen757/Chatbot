@@ -1,0 +1,104 @@
+{
+  "faq": [
+    {
+      "id": 1,
+      "question": "Comment puis-je m'inscrire à l'université ?",
+      "answer": "Pour vous inscrire, rendez-vous sur la page d'accueil, cliquez sur S'inscrire, remplissez vos informations personnelles, puis complétez vos informations académiques et téléchargez les documents requis."
+    },
+    {
+      "id": 2,
+      "question": "Quels documents sont nécessaires pour l'inscription ?",
+      "answer": "Vous avez besoin de votre CIN, matricule BAC, relevé de notes du BAC, et une photo d'identité récente."
+    },
+    {
+      "id": 3,
+      "question": "Comment vérifier le statut de mon inscription ?",
+      "answer": "Connectez-vous à votre tableau de bord étudiant. Le statut de votre inscription s'affiche en haut de page avec les détails de votre département et classe assignée."
+    },
+    {
+      "id": 4,
+      "question": "Puis-je modifier mes informations après inscription ?",
+      "answer": "Oui, certaines informations peuvent être modifiées depuis votre profil. Pour les modifications importantes comme le département ou la classe, contactez l'administration."
+    },
+    {
+      "id": 5,
+      "question": "Quand commence la nouvelle année universitaire ?",
+      "answer": "L'année universitaire commence généralement en septembre ou octobre. Les dates exactes sont annoncées sur le portail et par email."
+    },
+    {
+      "id": 6,
+      "question": "Où puis-je consulter mon emploi du temps ?",
+      "answer": "Votre emploi du temps est disponible dans votre tableau de bord étudiant, section Mon Emploi du Temps."
+    },
+    {
+      "id": 7,
+      "question": "Comment connaître les matières de ma classe ?",
+      "answer": "Les matières assignées à votre classe sont listées dans votre tableau de bord sous Mes Matières."
+    },
+    {
+      "id": 8,
+      "question": "Quel est le coefficient d'une matière ?",
+      "answer": "Le coefficient de chaque matière est indiqué dans la fiche de la matière accessible depuis Mes Matières."
+    },
+    {
+      "id": 9,
+      "question": "Qui est le professeur responsable d'une matière ?",
+      "answer": "Le professeur responsable est indiqué dans les détails de chaque matière dans votre tableau de bord."
+    },
+    {
+      "id": 10,
+      "question": "Où trouver les ressources pédagogiques ?",
+      "answer": "Les ressources pédagogiques comme les cours, TD et TP sont disponibles dans la section Mes Cours de votre espace étudiant."
+    },
+    {
+      "id": 11,
+      "question": "Où consulter mes notes ?",
+      "answer": "Vos notes sont disponibles dans votre tableau de bord, section Mes Notes."
+    },
+    {
+      "id": 12,
+      "question": "Quand les notes sont-elles publiées ?",
+      "answer": "Les notes sont généralement publiées dans les 2 semaines suivant l'évaluation. Vous recevrez une notification."
+    },
+    {
+      "id": 13,
+      "question": "Comment calculer ma moyenne ?",
+      "answer": "Votre moyenne est calculée automatiquement dans votre tableau de bord. Elle tient compte des coefficients de chaque matière."
+    },
+    {
+      "id": 14,
+      "question": "Que faire si je remarque une erreur dans mes notes ?",
+      "answer": "Contactez immédiatement le professeur responsable de la matière ou le chef de département avec une preuve de l'erreur."
+    },
+    {
+      "id": 15,
+      "question": "Quelle est la note de passage ?",
+      "answer": "La note minimale pour valider une matière est généralement 10 sur 20, sauf indication contraire du règlement de votre formation."
+    },
+    {
+      "id": 16,
+      "question": "Comment consulter mes absences ?",
+      "answer": "Vos absences sont enregistrées et consultables dans votre tableau de bord, section Ma Présence."
+    },
+    {
+      "id": 17,
+      "question": "Quel est le nombre maximum d'absences autorisé ?",
+      "answer": "Le nombre d'absences autorisées dépend de votre formation. Consultez le règlement intérieur ou contactez votre chef de département."
+    },
+    {
+      "id": 18,
+      "question": "Comment justifier une absence ?",
+      "answer": "Déposez un justificatif d'absence dans la section Justificatifs de votre espace étudiant ou auprès de l'administration."
+    },
+    {
+      "id": 19,
+      "question": "Puis-je être exclu pour trop d'absences ?",
+      "answer": "Oui, selon le règlement de l'université, un certain nombre d'absences non justifiées peut entraîner l'exclusion."
+    },
+    {
+      "id": 20,
+      "question": "Quand sont programmés les examens ?",
+      "answer": "Le calendrier des examens est publié dans votre tableau de bord et sur les panneaux d'affichage 2 semaines avant la session."
+    }
+  ]
+}
